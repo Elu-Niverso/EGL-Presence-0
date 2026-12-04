@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dfkfx8nc8olxo"]
+
+[ext_resource type="Script" uid="uid://d0mm1oa6i3d1s" path="res://main.gd" id="1_0xm2m"]
+[ext_resource type="Script" uid="uid://clyjfvmiibfow" path="res://screen.gd" id="2_h2yge"]
+
+[sub_resource type="QuadMesh" id="QuadMesh_jdjvp"]
+
+[node name="Main" type="Node3D" unique_id=1563221345]
+script = ExtResource("1_0xm2m")
+
+[node name="Screen" type="MeshInstance3D" parent="." unique_id=779163564]
+mesh = SubResource("QuadMesh_jdjvp")
+script = ExtResource("2_h2yge")
+
+[node name="Camera3D" type="Camera3D" parent="Screen" unique_id=1109901135]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.6603562)
